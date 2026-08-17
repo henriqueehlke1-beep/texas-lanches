@@ -1,0 +1,8 @@
+{
+  "name": "Texas Lanches - Hamburgueria Artesanal",
+  "description": "Cardápio digital e delivery oficial da Texas Lanches. O sabor que dá vontade de repetir! Hambúrgueres artesanais, porções caprichadas e pedidos diretos no WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
